@@ -1,0 +1,252 @@
+# Quêtes d'histoire : chaque île peut les réussir une fois (remises à zéro au prestige, voir config.yml).
+# Types : CASSER_BLOCS, CASSER_BLOC (cible = bloc), TUER_MOBS, TUER_MOB (cible = mob),
+#         OUVRIR_COFFRES, OUVRIR_COFFRE (cible = table), VAINCRE_GARDIENS, ATTEINDRE_PHASE (objectif = n° de phase),
+#         GAGNER_ARGENT, PRESTIGE (objectif = niveau)
+# cible peut contenir plusieurs valeurs séparées par des virgules. Seuls les mobs nés du bloc comptent.
+quetes:
+  premiers-pas:
+    nom: "&aPremiers pas"
+    icone: WOODEN_PICKAXE
+    description: ["&7Casse ton bloc 50 fois."]
+    type: CASSER_BLOCS
+    objectif: 50
+    phase-requise: 1
+    recompenses:
+      argent: 100
+      objets:
+        - {objet: STONE_PICKAXE, min: 1, max: 1}
+  bucheron:
+    nom: "&aApprenti bûcheron"
+    icone: OAK_LOG
+    description: ["&7Récolte 40 bûches de chêne ou de bouleau."]
+    type: CASSER_BLOC
+    cible: OAK_LOG,BIRCH_LOG
+    objectif: 40
+    phase-requise: 1
+    recompenses:
+      argent: 150
+      objets:
+        - {objet: IRON_AXE, min: 1, max: 1}
+  fermier:
+    nom: "&aÉleveur"
+    icone: WHEAT
+    description: ["&7Élimine 10 animaux nés du bloc."]
+    type: TUER_MOB
+    cible: COW,SHEEP,PIG,CHICKEN
+    objectif: 10
+    phase-requise: 1
+    recompenses:
+      argent: 150
+      objets:
+        - {objet: WHEAT_SEEDS, min: 16, max: 16}
+  chasseur-de-tresors:
+    nom: "&eChasseur de trésors"
+    icone: CHEST
+    description: ["&7Ouvre 5 coffres du bloc."]
+    type: OUVRIR_COFFRES
+    objectif: 5
+    phase-requise: 1
+    recompenses:
+      argent: 300
+  vers-les-cavernes:
+    nom: "&7Vers les profondeurs"
+    icone: STONE
+    description: ["&7Atteins la phase 2 : Les Cavernes."]
+    type: ATTEINDRE_PHASE
+    objectif: 2
+    phase-requise: 1
+    recompenses:
+      argent: 300
+      objets:
+        - {objet: TORCH, min: 32, max: 32}
+  mineur:
+    nom: "&7Mineur"
+    icone: IRON_ORE
+    description: ["&7Mine 30 minerais de fer ou de cuivre."]
+    type: CASSER_BLOC
+    cible: IRON_ORE,COPPER_ORE,DEEPSLATE_IRON_ORE
+    objectif: 30
+    phase-requise: 2
+    recompenses:
+      argent: 500
+      objets:
+        - {objet: IRON_PICKAXE, min: 1, max: 1, enchantements: {efficiency: 2}}
+  diamants:
+    nom: "&bQui cherche trouve"
+    icone: DIAMOND_ORE
+    description: ["&7Mine 5 minerais de diamant."]
+    type: CASSER_BLOC
+    cible: DIAMOND_ORE,DEEPSLATE_DIAMOND_ORE
+    objectif: 5
+    phase-requise: 2
+    recompenses:
+      argent: 1500
+      xp: 100
+  premier-gardien:
+    nom: "&cTueur de gardien"
+    icone: IRON_SWORD
+    description: ["&7Vaincs ton premier gardien de phase."]
+    type: VAINCRE_GARDIENS
+    objectif: 1
+    phase-requise: 1
+    recompenses:
+      argent: 500
+      objets:
+        - {objet: SHIELD, min: 1, max: 1}
+  mille-blocs:
+    nom: "&eMille coups"
+    icone: GOLDEN_PICKAXE
+    description: ["&7Casse ton bloc 1 000 fois."]
+    type: CASSER_BLOCS
+    objectif: 1000
+    phase-requise: 2
+    recompenses:
+      argent: 1500
+  pourfendeur:
+    nom: "&cPourfendeur de monstres"
+    icone: ZOMBIE_HEAD
+    description: ["&7Élimine 50 monstres nés du bloc."]
+    type: TUER_MOB
+    cible: ZOMBIE,SKELETON,SPIDER,CAVE_SPIDER,CREEPER,HUSK,STRAY,DROWNED,WITCH
+    objectif: 50
+    phase-requise: 2
+    recompenses:
+      argent: 2000
+      objets:
+        - {objet: IRON_SWORD, min: 1, max: 1, enchantements: {sharpness: 3}}
+  foret-ancienne:
+    nom: "&2Gardien des bois"
+    icone: DARK_OAK_LOG
+    description: ["&7Atteins la phase 3 : La Forêt Ancienne."]
+    type: ATTEINDRE_PHASE
+    objectif: 3
+    phase-requise: 2
+    recompenses:
+      argent: 1000
+  plongeur:
+    nom: "&3Plongeur"
+    icone: PRISMARINE_SHARD
+    description: ["&7Casse 100 blocs de prismarine ou de corail."]
+    type: CASSER_BLOC
+    cible: PRISMARINE,PRISMARINE_BRICKS,DARK_PRISMARINE,TUBE_CORAL_BLOCK,BRAIN_CORAL_BLOCK,BUBBLE_CORAL_BLOCK,FIRE_CORAL_BLOCK,HORN_CORAL_BLOCK
+    objectif: 100
+    phase-requise: 4
+    recompenses:
+      argent: 3000
+      objets:
+        - {objet: TURTLE_HELMET, min: 1, max: 1}
+  tresors-engloutis:
+    nom: "&3Trésors engloutis"
+    icone: HEART_OF_THE_SEA
+    description: ["&7Ouvre 5 coffres des abysses."]
+    type: OUVRIR_COFFRE
+    cible: ocean
+    objectif: 5
+    phase-requise: 4
+    recompenses:
+      argent: 3000
+  cinq-gardiens:
+    nom: "&cChasseur de gardiens"
+    icone: DIAMOND_SWORD
+    description: ["&7Vaincs 5 gardiens de phase."]
+    type: VAINCRE_GARDIENS
+    objectif: 5
+    phase-requise: 4
+    recompenses:
+      argent: 6000
+      objets:
+        - {objet: DIAMOND_SWORD, min: 1, max: 1, enchantements: {sharpness: 4, looting: 2}}
+  pharaon:
+    nom: "&6Le tombeau du pharaon"
+    icone: SANDSTONE
+    description: ["&7Atteins la phase 6 : Le Désert Brûlant."]
+    type: ATTEINDRE_PHASE
+    objectif: 6
+    phase-requise: 5
+    recompenses:
+      argent: 5000
+  fortune:
+    nom: "&6Fortune faite"
+    icone: GOLD_BLOCK
+    description: ["&7Gagne 100 000 $ grâce au bloc."]
+    type: GAGNER_ARGENT
+    objectif: 100000
+    phase-requise: 5
+    recompenses:
+      argent: 10000
+      objets:
+        - {objet: EMERALD_BLOCK, min: 3, max: 3}
+  dix-mille:
+    nom: "&eDix mille coups"
+    icone: DIAMOND_PICKAXE
+    description: ["&7Casse ton bloc 10 000 fois."]
+    type: CASSER_BLOCS
+    objectif: 10000
+    phase-requise: 6
+    recompenses:
+      argent: 15000
+      objets:
+        - {objet: DIAMOND_PICKAXE, min: 1, max: 1, enchantements: {efficiency: 5, unbreaking: 3, fortune: 3}}
+  coffres-legendaires:
+    nom: "&6Né sous une bonne étoile"
+    icone: TOTEM_OF_UNDYING
+    description: ["&7Ouvre 3 coffres légendaires."]
+    type: OUVRIR_COFFRE
+    cible: legendaire
+    objectif: 3
+    phase-requise: 5
+    recompenses:
+      argent: 15000
+  sculk:
+    nom: "&3Le silence des profondeurs"
+    icone: SCULK
+    description: ["&7Casse 200 blocs de sculk."]
+    type: CASSER_BLOC
+    cible: SCULK,SCULK_CATALYST,SCULK_SENSOR
+    objectif: 200
+    phase-requise: 9
+    recompenses:
+      argent: 12000
+      objets:
+        - {objet: ECHO_SHARD, min: 8, max: 8}
+  enfer:
+    nom: "&cAux portes de l'enfer"
+    icone: NETHERRACK
+    description: ["&7Atteins la phase 10 : Les Terres Infernales."]
+    type: ATTEINDRE_PHASE
+    objectif: 10
+    phase-requise: 9
+    recompenses:
+      argent: 15000
+  debris:
+    nom: "&4Débris antiques"
+    icone: ANCIENT_DEBRIS
+    description: ["&7Mine 10 débris antiques."]
+    type: CASSER_BLOC
+    cible: ANCIENT_DEBRIS
+    objectif: 10
+    phase-requise: 10
+    recompenses:
+      argent: 25000
+      objets:
+        - {objet: NETHERITE_UPGRADE_SMITHING_TEMPLATE, min: 1, max: 1}
+  maitre:
+    nom: "&d&lMaître du Bloc Infini"
+    icone: DRAGON_EGG
+    description: ["&7Termine toutes les phases."]
+    type: ATTEINDRE_PHASE
+    objectif: 13
+    phase-requise: 12
+    recompenses:
+      argent: 50000
+      objets:
+        - {objet: DRAGON_HEAD, min: 1, max: 1}
+  renaissance:
+    nom: "&d&lRenaissance"
+    icone: NETHER_STAR
+    description: ["&7Fais ton premier prestige."]
+    type: PRESTIGE
+    objectif: 1
+    phase-requise: 1
+    recompenses:
+      argent: 25000

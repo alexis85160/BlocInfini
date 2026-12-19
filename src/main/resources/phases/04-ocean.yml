@@ -1,0 +1,69 @@
+ocean:
+  ordre: 4
+  nom: "&3Les Abysses"
+  couleur: "&3"
+  icone: PRISMARINE
+  description:
+    - "&7Le bloc plonge sous l'océan."
+    - "&7Trésors engloutis et créatures marines."
+  blocs-requis: 900
+  biome: warm_ocean
+  argent-par-bloc: 2.5
+  blocs:
+    SAND: 15
+    GRAVEL: 8
+    CLAY: 10
+    PRISMARINE: 12
+    PRISMARINE_BRICKS: 6
+    DARK_PRISMARINE: 5
+    SEA_LANTERN: 3
+    SPONGE: 1
+    DRIED_KELP_BLOCK: 6
+    TUBE_CORAL_BLOCK: 4
+    BRAIN_CORAL_BLOCK: 4
+    BUBBLE_CORAL_BLOCK: 4
+    FIRE_CORAL_BLOCK: 4
+    HORN_CORAL_BLOCK: 4
+    MAGMA_BLOCK: 3
+    PACKED_ICE: 2
+    IRON_ORE: 4
+    GOLD_ORE: 3
+    LAPIS_ORE: 3
+  coffres:
+    chance: 4.5
+    tables:
+      commun: 40
+      ocean: 45
+      rare: 12
+      epique: 3
+  mobs:
+    chance: 5
+    liste:
+      DROWNED: 30
+      TURTLE: 15
+      AXOLOTL: 10
+      DOLPHIN: 10
+      COD: 15
+      SALMON: 15
+      TROPICAL_FISH: 10
+  gardien:
+    type: DROWNED
+    nom: "&3&lSeigneur des Marées"
+    vie: 200
+    degats: 7
+    vitesse: 0.28
+    armure: 6
+    couleur-barre: BLUE
+    equipement:
+      casque: TURTLE_HELMET
+      main: TRIDENT
+    effets: ["water_breathing:1"]
+    renforts:
+      mobs: [DROWNED, GUARDIAN]
+      toutes-les-secondes: 20
+    recompenses:
+      argent: 1500
+      xp: 160
+    coffre: ocean
+  recompenses:
+    argent: 1400

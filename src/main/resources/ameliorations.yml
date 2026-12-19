@@ -1,0 +1,130 @@
+# Améliorations achetées avec l'argent du serveur (XConomy). Partagées par toute l'île.
+# effet :
+#   CHANCE_COFFRE : + valeur points de chance de coffre
+#   DOUBLE_BUTIN  : valeur % de chance de doubler les objets du bloc
+#   ARGENT        : + valeur % d'argent par bloc
+#   EXPERIENCE    : + valeur % d'XP
+#   COFFRE_RARE   : valeur % de chance qu'un coffre monte d'un rang (commun -> rare -> épique -> légendaire)
+#   AIMANT        : les objets vont directement dans l'inventaire (1 niveau suffit)
+#   CHANCE_MOB    : - valeur % de mobs (moins de créatures)
+#   BLOC_SPECIAL  : valeur % de chance d'obtenir un bloc de la phase SUIVANTE
+# %valeur% = effet actuel, %suivant% = effet au niveau suivant
+# case : position dans le menu (0 à 44), facultatif
+ameliorations:
+  fortune-du-coffre:
+    nom: "&eFlair du chercheur"
+    icone: CHEST
+    case: 10
+    effet: CHANCE_COFFRE
+    description:
+      - "&7Augmente la chance qu'un"
+      - "&7coffre apparaisse à la place du bloc."
+      - ""
+      - "&7Actuel : &e+%valeur% pts &8» &e+%suivant% pts"
+    niveaux:
+      - {prix: 2500, valeur: 0.5}
+      - {prix: 7500, valeur: 1}
+      - {prix: 20000, valeur: 1.5, phase-requise: 3}
+      - {prix: 50000, valeur: 2, phase-requise: 5}
+      - {prix: 120000, valeur: 3, phase-requise: 8}
+  double-butin:
+    nom: "&bCorne d'abondance"
+    icone: HOPPER
+    case: 12
+    effet: DOUBLE_BUTIN
+    description:
+      - "&7Chance de doubler les objets"
+      - "&7donnés par le bloc."
+      - ""
+      - "&7Actuel : &b%valeur%% &8» &b%suivant%%"
+    niveaux:
+      - {prix: 5000, valeur: 5}
+      - {prix: 15000, valeur: 10, phase-requise: 2}
+      - {prix: 40000, valeur: 15, phase-requise: 4}
+      - {prix: 90000, valeur: 22, phase-requise: 6}
+      - {prix: 200000, valeur: 30, phase-requise: 9}
+  argent:
+    nom: "&6Bourse pleine"
+    icone: GOLD_INGOT
+    case: 14
+    effet: ARGENT
+    description:
+      - "&7Plus d'argent à chaque bloc cassé."
+      - ""
+      - "&7Actuel : &6+%valeur%% &8» &6+%suivant%%"
+    niveaux:
+      - {prix: 3000, valeur: 10}
+      - {prix: 10000, valeur: 25}
+      - {prix: 30000, valeur: 50, phase-requise: 4}
+      - {prix: 80000, valeur: 75, phase-requise: 6}
+      - {prix: 200000, valeur: 100, phase-requise: 9}
+  experience:
+    nom: "&aSagesse"
+    icone: EXPERIENCE_BOTTLE
+    case: 16
+    effet: EXPERIENCE
+    description:
+      - "&7Plus d'expérience par bloc"
+      - "&7et par créature vaincue."
+      - ""
+      - "&7Actuel : &a+%valeur%% &8» &a+%suivant%%"
+    niveaux:
+      - {prix: 2000, valeur: 25}
+      - {prix: 8000, valeur: 50}
+      - {prix: 25000, valeur: 100, phase-requise: 4}
+      - {prix: 70000, valeur: 150, phase-requise: 7}
+  coffre-beni:
+    nom: "&dCoffre béni"
+    icone: ENDER_CHEST
+    case: 20
+    effet: COFFRE_RARE
+    description:
+      - "&7Chance qu'un coffre devienne"
+      - "&7plus rare d'un cran."
+      - ""
+      - "&7Actuel : &d%valeur%% &8» &d%suivant%%"
+    niveaux:
+      - {prix: 10000, valeur: 5, phase-requise: 2}
+      - {prix: 35000, valeur: 10, phase-requise: 4}
+      - {prix: 90000, valeur: 15, phase-requise: 7}
+      - {prix: 250000, valeur: 25, phase-requise: 10}
+  aimant:
+    nom: "&3Aimant du vide"
+    icone: LODESTONE
+    case: 22
+    effet: AIMANT
+    description:
+      - "&7Les objets du bloc vont directement"
+      - "&7dans ton inventaire. Plus rien ne"
+      - "&7tombe dans le vide !"
+    niveaux:
+      - {prix: 15000, valeur: 1, phase-requise: 2}
+  serenite:
+    nom: "&fSérénité"
+    icone: WHITE_BANNER
+    case: 24
+    effet: CHANCE_MOB
+    description:
+      - "&7Moins de créatures apparaissent"
+      - "&7sur ton bloc."
+      - ""
+      - "&7Actuel : &f-%valeur%% &8» &f-%suivant%%"
+    niveaux:
+      - {prix: 4000, valeur: 25}
+      - {prix: 12000, valeur: 50}
+      - {prix: 30000, valeur: 75}
+      - {prix: 60000, valeur: 100}
+  vision:
+    nom: "&5Vision du futur"
+    icone: ENDER_EYE
+    case: 31
+    effet: BLOC_SPECIAL
+    description:
+      - "&7Chance d'obtenir un bloc de la"
+      - "&7phase suivante avant tout le monde."
+      - ""
+      - "&7Actuel : &5%valeur%% &8» &5%suivant%%"
+    niveaux:
+      - {prix: 20000, valeur: 2, phase-requise: 3}
+      - {prix: 60000, valeur: 4, phase-requise: 6}
+      - {prix: 150000, valeur: 6, phase-requise: 9, prestige-requis: 1}

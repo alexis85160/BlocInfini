@@ -1,0 +1,27 @@
+# Table de coffre. La clé (commun) est utilisée dans les phases.
+# rang : plus il est haut, plus le coffre est rare (l'amélioration "Coffre béni" fait monter d'un rang)
+# objets : objet (matériau ou itemsadder:pack:id), min, max, poids (chance relative), nom, lore, enchantements
+commun:
+  nom: "&fCoffre commun"
+  rang: 1
+  conteneur: CHEST
+  objets-min: 3
+  objets-max: 5
+  argent: 10
+  particule: HAPPY_VILLAGER
+  son: BLOCK_CHEST_OPEN
+  annonce: false
+  objets:
+    - {objet: BREAD, min: 2, max: 6, poids: 20}
+    - {objet: APPLE, min: 1, max: 4, poids: 15}
+    - {objet: OAK_SAPLING, min: 1, max: 3, poids: 12}
+    - {objet: WHEAT_SEEDS, min: 2, max: 8, poids: 12}
+    - {objet: TORCH, min: 4, max: 16, poids: 12}
+    - {objet: COAL, min: 2, max: 8, poids: 12}
+    - {objet: IRON_NUGGET, min: 3, max: 9, poids: 10}
+    - {objet: STRING, min: 2, max: 5, poids: 8}
+    - {objet: BONE_MEAL, min: 2, max: 8, poids: 10}
+    - {objet: SUGAR_CANE, min: 1, max: 3, poids: 8}
+    - {objet: BUCKET, min: 1, max: 1, poids: 4}
+    - {objet: PUMPKIN_SEEDS, min: 1, max: 3, poids: 5}
+    - {objet: MELON_SEEDS, min: 1, max: 3, poids: 5}

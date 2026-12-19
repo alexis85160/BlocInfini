@@ -1,0 +1,64 @@
+profondeurs:
+  ordre: 9
+  nom: "&8Les Profondeurs Sombres"
+  couleur: "&3"
+  icone: SCULK
+  description:
+    - "&7Le silence absolu... Le sculk"
+    - "&7se répand. Ne fais pas de bruit."
+  blocs-requis: 2000
+  biome: deep_dark
+  argent-par-bloc: 5
+  bloc-sceau: REINFORCED_DEEPSLATE
+  blocs:
+    DEEPSLATE: 20
+    COBBLED_DEEPSLATE: 10
+    SCULK: 15
+    SCULK_CATALYST: 1
+    SCULK_SENSOR: 1
+    POLISHED_DEEPSLATE: 5
+    DEEPSLATE_BRICKS: 5
+    DEEPSLATE_TILES: 4
+    SMOOTH_BASALT: 4
+    DEEPSLATE_COAL_ORE: 6
+    DEEPSLATE_IRON_ORE: 7
+    DEEPSLATE_GOLD_ORE: 5
+    DEEPSLATE_REDSTONE_ORE: 5
+    DEEPSLATE_LAPIS_ORE: 4
+    DEEPSLATE_DIAMOND_ORE: 3
+    DEEPSLATE_EMERALD_ORE: 1
+    AMETHYST_BLOCK: 3
+    BUDDING_AMETHYST: 0.2
+  coffres:
+    chance: 6
+    tables:
+      rare: 45
+      epique: 45
+      legendaire: 10
+  mobs:
+    chance: 5
+    liste:
+      ZOMBIE: 25
+      SKELETON: 25
+      CREEPER: 20
+      ENDERMAN: 10
+      CAVE_SPIDER: 20
+  gardien:
+    type: EVOKER
+    nom: "&3&lL'Écho des Profondeurs"
+    vie: 520
+    vitesse: 0.32
+    armure: 8
+    couleur-barre: BLUE
+    effets: ["resistance:1"]
+    renforts:
+      mobs: [VEX, ZOMBIE]
+      toutes-les-secondes: 15
+    recompenses:
+      argent: 7000
+      xp: 450
+    coffre: tresor-gardien
+  recompenses:
+    argent: 6000
+    objets:
+      - {objet: ECHO_SHARD, min: 4, max: 4}

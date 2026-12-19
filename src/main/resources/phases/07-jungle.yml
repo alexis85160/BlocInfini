@@ -1,0 +1,61 @@
+jungle:
+  ordre: 7
+  nom: "&2La Jungle Sauvage"
+  couleur: "&2"
+  icone: JUNGLE_LOG
+  description:
+    - "&7Une végétation luxuriante explose"
+    - "&7du bloc. Gare aux prédateurs !"
+  blocs-requis: 1500
+  biome: jungle
+  argent-par-bloc: 4
+  blocs:
+    JUNGLE_LOG: 20
+    JUNGLE_LEAVES: 10
+    MOSS_BLOCK: 10
+    MOSSY_COBBLESTONE: 8
+    MOSSY_STONE_BRICKS: 6
+    CRACKED_STONE_BRICKS: 4
+    CHISELED_STONE_BRICKS: 2
+    MELON: 6
+    PUMPKIN: 3
+    MUD: 6
+    BAMBOO_BLOCK: 6
+    EMERALD_ORE: 3
+    GOLD_ORE: 5
+    DIAMOND_ORE: 1.5
+    LAPIS_ORE: 4
+  coffres:
+    chance: 5.5
+    tables:
+      commun: 30
+      rare: 45
+      epique: 22
+      legendaire: 3
+  mobs:
+    chance: 5
+    liste:
+      OCELOT: 15
+      PARROT: 20
+      PANDA: 10
+      SPIDER: 20
+      CREEPER: 15
+      ZOMBIE: 20
+  gardien:
+    type: RAVAGER
+    nom: "&2&lLe Fauve de la Jungle"
+    vie: 400
+    degats: 10
+    vitesse: 0.28
+    couleur-barre: GREEN
+    renforts:
+      mobs: [VINDICATOR, PILLAGER]
+      toutes-les-secondes: 20
+    recompenses:
+      argent: 4000
+      xp: 300
+    coffre: tresor-gardien
+  recompenses:
+    argent: 3600
+    objets:
+      - {objet: DIAMOND, min: 5, max: 5}

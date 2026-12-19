@@ -1,0 +1,80 @@
+# Coffres à thème, utilisés par certaines phases
+ocean:
+  nom: "&3Coffre des abysses"
+  rang: 2
+  conteneur: CHEST
+  objets-min: 3
+  objets-max: 6
+  argent: 60
+  particule: BUBBLE_POP
+  son: AMBIENT_UNDERWATER_ENTER
+  objets:
+    - {objet: PRISMARINE_SHARD, min: 4, max: 12, poids: 18}
+    - {objet: PRISMARINE_CRYSTALS, min: 4, max: 12, poids: 16}
+    - {objet: NAUTILUS_SHELL, min: 1, max: 2, poids: 8}
+    - {objet: HEART_OF_THE_SEA, min: 1, max: 1, poids: 2}
+    - {objet: COD, min: 3, max: 8, poids: 14}
+    - {objet: SALMON, min: 3, max: 8, poids: 14}
+    - {objet: KELP, min: 4, max: 16, poids: 12}
+    - {objet: SEA_PICKLE, min: 1, max: 4, poids: 8}
+    - {objet: TRIDENT, min: 1, max: 1, poids: 1}
+    - {objet: ENCHANTED_BOOK, min: 1, max: 1, poids: 4, enchantements: {respiration: 3}}
+    - {objet: ENCHANTED_BOOK, min: 1, max: 1, poids: 4, enchantements: {depth_strider: 3}}
+
+nether:
+  nom: "&cCoffre infernal"
+  rang: 3
+  conteneur: CHEST
+  objets-min: 4
+  objets-max: 7
+  argent: 300
+  particule: FLAME
+  son: ENTITY_BLAZE_SHOOT
+  objets:
+    - {objet: GOLD_INGOT, min: 4, max: 12, poids: 16}
+    - {objet: BLAZE_ROD, min: 2, max: 6, poids: 14}
+    - {objet: NETHER_WART, min: 3, max: 8, poids: 14}
+    - {objet: MAGMA_CREAM, min: 2, max: 6, poids: 10}
+    - {objet: GHAST_TEAR, min: 1, max: 3, poids: 8}
+    - {objet: QUARTZ, min: 8, max: 24, poids: 12}
+    - {objet: ANCIENT_DEBRIS, min: 1, max: 3, poids: 6}
+    - {objet: NETHERITE_SCRAP, min: 1, max: 2, poids: 4}
+    - {objet: CRYING_OBSIDIAN, min: 2, max: 6, poids: 8}
+    - {objet: GOLDEN_CARROT, min: 4, max: 12, poids: 10}
+
+neant:
+  nom: "&dCoffre du Néant"
+  rang: 4
+  conteneur: SHULKER_BOX
+  objets-min: 4
+  objets-max: 8
+  argent: 800
+  particule: PORTAL
+  son: BLOCK_END_PORTAL_SPAWN
+  annonce: true
+  objets:
+    - {objet: ENDER_PEARL, min: 4, max: 12, poids: 16}
+    - {objet: CHORUS_FRUIT, min: 4, max: 16, poids: 14}
+    - {objet: SHULKER_SHELL, min: 2, max: 4, poids: 10}
+    - {objet: DRAGON_BREATH, min: 1, max: 4, poids: 8}
+    - {objet: END_CRYSTAL, min: 1, max: 2, poids: 6}
+    - {objet: ELYTRA, min: 1, max: 1, poids: 3}
+    - {objet: DRAGON_HEAD, min: 1, max: 1, poids: 2}
+    - {objet: NETHERITE_INGOT, min: 1, max: 2, poids: 6}
+    - {objet: ENCHANTED_GOLDEN_APPLE, min: 1, max: 1, poids: 4}
+
+tresor-gardien:
+  nom: "&c&lTrésor du gardien"
+  rang: 0
+  conteneur: CHEST
+  objets-min: 3
+  objets-max: 5
+  argent: 0
+  objets:
+    - {objet: DIAMOND, min: 2, max: 5, poids: 20}
+    - {objet: EMERALD, min: 4, max: 10, poids: 18}
+    - {objet: GOLDEN_APPLE, min: 2, max: 4, poids: 15}
+    - {objet: EXPERIENCE_BOTTLE, min: 16, max: 32, poids: 18}
+    - {objet: NETHERITE_SCRAP, min: 1, max: 2, poids: 6}
+    - {objet: TOTEM_OF_UNDYING, min: 1, max: 1, poids: 5}
+    - {objet: ENCHANTED_BOOK, min: 1, max: 1, poids: 8, enchantements: {mending: 1}}

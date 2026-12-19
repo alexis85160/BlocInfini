@@ -1,0 +1,72 @@
+BLOC INFINI - plan des fichiers
+===============================
+(ce fichier est remis à jour à chaque démarrage ; documentation complète :
+ https://github.com/alexis85160/BlocInfini)
+
+config.yml           réglages généraux : mode (SuperiorSkyblock2 / autonome), argent par bloc,
+                     hologramme, barre de progression, gardiens, prestige, paliers, boosters, Dynmap
+messages.yml         tous les textes (les textes manquants s'y ajoutent tout seuls au fil du jeu)
+ameliorations.yml    les améliorations achetables (coffres, butin, argent, XP, aimant...)
+
+phases/              une phase par fichier ; l'ordre de jeu suit la clé "ordre"
+coffres/             les tables de coffres (commun, rare, épique, légendaire, thèmes, gardiens)
+quetes/              histoire.yml (une fois par île) et quotidiennes.yml (tirées au sort chaque jour)
+donnees/             progression des îles -> ne pas modifier quand le serveur est allumé
+donnees/sauvegardes/ une copie zip par jour des données (7 jours gardés par défaut)
+
+FONCTIONNEMENT
+- Avec SuperiorSkyblock2 : à la création d'une île (/is create), le Bloc Infini apparaît au centre,
+  juste sous les pieds. Toute l'équipe de l'île partage la même progression.
+  Le chef peut le déplacer avec /ob deplacer (en regardant un bloc de son île).
+- Chaque bloc cassé rapporte de l'argent (XConomy), de l'XP, fait avancer la phase et les quêtes.
+- Le bloc peut se transformer en coffre (selon la phase et les améliorations) ou faire apparaître un mob.
+- À la fin d'une phase, un GARDIEN apparaît et scelle le bloc : il faut le vaincre pour passer à la suite.
+- Après la dernière phase : la phase finale se répète, et le PRESTIGE devient possible
+  (retour en phase 1 avec des bonus permanents).
+
+PHASE - champs disponibles
+  ordre, nom, couleur, icone, description, blocs-requis, biome (ex : plains, desert, deep_dark),
+  argent-par-bloc, xp-par-bloc, bloc-sceau (bloc pendant le combat du gardien), message-entree,
+  blocs: {BLOC: poids}  (les blocs ItemsAdder s'écrivent "itemsadder:pack:id")
+  coffres: chance (en %), tables: {table: poids}
+  mobs: chance (en %), liste: {MOB: poids}
+  gardien: type, nom, vie, degats, vitesse, armure, couleur-barre, equipement (casque, plastron,
+           jambieres, bottes, main, main-gauche), effets ["strength:2"], renforts (mobs, toutes-les-secondes),
+           recompenses, coffre
+  recompenses: argent, xp, objets, commandes (données à chaque membre connecté à la fin de la phase)
+
+RÉCOMPENSES (partout pareil)
+  argent: 100
+  xp: 50
+  objets:
+    - {objet: DIAMOND, min: 1, max: 3}
+    - {objet: "itemsadder:monpack:rubis", min: 1, max: 1}
+  commandes:
+    - "lp user %joueur% permission set mon.grade true"
+
+COMMANDES
+  /ob                menu principal          /ob go           aller à son bloc
+  /ob phases         toutes les phases       /ob quetes       quêtes
+  /ob reclamer       réclamer toutes les quêtes terminées
+  /ob ameliorations  améliorations           /ob prestige     prestige
+  /ob top            classement              /ob deplacer     déplacer le bloc (chef)
+  /ob barre          afficher/masquer la barre de progression
+  /oba               administration (reload, info, voir, phase, blocs, prestige, reset,
+                     gardien, coffre, booster, sauvegarder, version)
+
+PERMISSIONS
+  blocinfini.joueur  (tout le monde) : donne toutes les blocinfini.commande.<sous-commande>
+  blocinfini.commande.deplacer, .top, .prestige... : retirer une seule commande à un groupe
+  blocinfini.admin   (op) : /oba, casser le bloc des autres îles, alertes de mise à jour
+
+PLACEHOLDERS (PlaceholderAPI)
+  %blocinfini_a_ile% (oui/non)  %blocinfini_ile%  %blocinfini_rang%
+  %blocinfini_phase%  %blocinfini_phase_brut%  %blocinfini_phase_numero%  %blocinfini_phases_total%
+  %blocinfini_blocs%  %blocinfini_blocs_requis%  %blocinfini_blocs_restants%  %blocinfini_blocs_total%
+  %blocinfini_progression%  %blocinfini_barre%  %blocinfini_prestige%  %blocinfini_prestige_romain%
+  %blocinfini_gardien%  %blocinfini_termine%  %blocinfini_coffres%  %blocinfini_mobs%  %blocinfini_gardiens%
+  %blocinfini_contribution%  %blocinfini_multiplicateur_argent%
+  %blocinfini_top_1_nom%  %blocinfini_top_1_blocs%  %blocinfini_top_1_prestige%  %blocinfini_top_1_phase%
+  %blocinfini_booster_argent%  (multiplicateur actuel : argent, coffre, xp, butin, blocs)
+
+Après une modification : /oba reload  (les erreurs sont listées dans le chat et la console)

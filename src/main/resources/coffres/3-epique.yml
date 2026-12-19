@@ -1,0 +1,24 @@
+epique:
+  nom: "&5Coffre épique"
+  rang: 3
+  conteneur: BARREL
+  objets-min: 4
+  objets-max: 7
+  argent: 250
+  particule: WITCH
+  son: ENTITY_EVOKER_CAST_SPELL
+  annonce: false
+  objets:
+    - {objet: DIAMOND, min: 2, max: 6, poids: 18}
+    - {objet: EMERALD, min: 3, max: 10, poids: 14}
+    - {objet: GOLDEN_APPLE, min: 1, max: 3, poids: 12}
+    - {objet: EXPERIENCE_BOTTLE, min: 10, max: 32, poids: 12}
+    - {objet: ENDER_PEARL, min: 2, max: 6, poids: 10}
+    - {objet: BLAZE_ROD, min: 2, max: 6, poids: 8}
+    - {objet: ANCIENT_DEBRIS, min: 1, max: 2, poids: 4}
+    - {objet: DIAMOND_PICKAXE, min: 1, max: 1, poids: 5, enchantements: {efficiency: 4, unbreaking: 3, fortune: 2}}
+    - {objet: DIAMOND_SWORD, min: 1, max: 1, poids: 5, enchantements: {sharpness: 4, looting: 2}}
+    - {objet: ENCHANTED_BOOK, min: 1, max: 1, poids: 5, enchantements: {fortune: 3}}
+    - {objet: ENCHANTED_BOOK, min: 1, max: 1, poids: 5, enchantements: {mending: 1}}
+    - {objet: TOTEM_OF_UNDYING, min: 1, max: 1, poids: 2}
+    - {objet: SHULKER_SHELL, min: 1, max: 2, poids: 3}

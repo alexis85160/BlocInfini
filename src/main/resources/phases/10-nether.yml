@@ -1,0 +1,72 @@
+nether:
+  ordre: 10
+  nom: "&cLes Terres Infernales"
+  couleur: "&c"
+  icone: NETHERRACK
+  description:
+    - "&7Le bloc s'embrase : bienvenue"
+    - "&7aux portes du Nether !"
+  blocs-requis: 2500
+  biome: crimson_forest
+  argent-par-bloc: 6
+  bloc-sceau: CRYING_OBSIDIAN
+  blocs:
+    NETHERRACK: 22
+    CRIMSON_NYLIUM: 6
+    WARPED_NYLIUM: 6
+    CRIMSON_STEM: 6
+    WARPED_STEM: 6
+    NETHER_WART_BLOCK: 4
+    WARPED_WART_BLOCK: 4
+    SOUL_SAND: 8
+    SOUL_SOIL: 6
+    BASALT: 6
+    BLACKSTONE: 6
+    MAGMA_BLOCK: 4
+    GLOWSTONE: 4
+    SHROOMLIGHT: 2
+    NETHER_QUARTZ_ORE: 8
+    NETHER_GOLD_ORE: 8
+    GILDED_BLACKSTONE: 2
+    ANCIENT_DEBRIS: 0.4
+  coffres:
+    chance: 6
+    tables:
+      rare: 30
+      nether: 50
+      epique: 15
+      legendaire: 5
+  mobs:
+    chance: 6
+    liste:
+      ZOMBIFIED_PIGLIN: 25
+      PIGLIN: 15
+      MAGMA_CUBE: 15
+      BLAZE: 15
+      WITHER_SKELETON: 10
+      STRIDER: 10
+      HOGLIN: 10
+  gardien:
+    type: WITHER_SKELETON
+    nom: "&4&lLe Seigneur des Cendres"
+    vie: 650
+    degats: 13
+    vitesse: 0.32
+    armure: 12
+    couleur-barre: RED
+    equipement:
+      casque: NETHERITE_HELMET
+      plastron: DIAMOND_CHESTPLATE
+      main: NETHERITE_SWORD
+    effets: ["fire_resistance:1", "strength:1"]
+    renforts:
+      mobs: [BLAZE, WITHER_SKELETON]
+      toutes-les-secondes: 15
+    recompenses:
+      argent: 10000
+      xp: 600
+    coffre: nether
+  recompenses:
+    argent: 8000
+    objets:
+      - {objet: NETHERITE_SCRAP, min: 2, max: 2}

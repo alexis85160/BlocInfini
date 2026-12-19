@@ -1,0 +1,65 @@
+desert:
+  ordre: 6
+  nom: "&eLe Désert Brûlant"
+  couleur: "&e"
+  icone: SANDSTONE
+  description:
+    - "&7Le sable brûle sous tes pieds."
+    - "&7Des tombeaux oubliés cachent des trésors."
+  blocs-requis: 1300
+  biome: desert
+  argent-par-bloc: 3.5
+  blocs:
+    SAND: 22
+    SANDSTONE: 15
+    SMOOTH_SANDSTONE: 6
+    CHISELED_SANDSTONE: 3
+    CUT_SANDSTONE: 5
+    RED_SAND: 8
+    RED_SANDSTONE: 6
+    TERRACOTTA: 8
+    ORANGE_TERRACOTTA: 4
+    CACTUS: 0
+    GOLD_ORE: 6
+    IRON_ORE: 5
+    REDSTONE_ORE: 5
+    DIAMOND_ORE: 1.2
+    SUSPICIOUS_SAND: 1
+  coffres:
+    chance: 5
+    tables:
+      commun: 35
+      rare: 45
+      epique: 18
+      legendaire: 2
+  mobs:
+    chance: 5
+    liste:
+      HUSK: 40
+      RABBIT: 20
+      CAMEL: 10
+      SPIDER: 15
+      CREEPER: 15
+  gardien:
+    type: HUSK
+    nom: "&6&lLe Pharaon des Sables"
+    vie: 330
+    degats: 9
+    vitesse: 0.3
+    armure: 10
+    couleur-barre: YELLOW
+    equipement:
+      casque: GOLDEN_HELMET
+      plastron: GOLDEN_CHESTPLATE
+      jambieres: GOLDEN_LEGGINGS
+      main: GOLDEN_SWORD
+    effets: ["fire_resistance:1", "strength:1"]
+    renforts:
+      mobs: [HUSK]
+      toutes-les-secondes: 15
+    recompenses:
+      argent: 3000
+      xp: 250
+    coffre: tresor-gardien
+  recompenses:
+    argent: 2800

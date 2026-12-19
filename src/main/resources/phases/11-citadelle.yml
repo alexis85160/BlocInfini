@@ -1,0 +1,68 @@
+citadelle:
+  ordre: 11
+  nom: "&6La Citadelle Dorée"
+  couleur: "&6"
+  icone: GILDED_BLACKSTONE
+  description:
+    - "&7Les ruines d'un royaume d'or."
+    - "&7Les Piglins veillent sur leur trésor."
+  blocs-requis: 3000
+  biome: basalt_deltas
+  argent-par-bloc: 7
+  bloc-sceau: CRYING_OBSIDIAN
+  blocs:
+    POLISHED_BLACKSTONE_BRICKS: 15
+    CRACKED_POLISHED_BLACKSTONE_BRICKS: 8
+    CHISELED_POLISHED_BLACKSTONE: 4
+    BLACKSTONE: 12
+    GILDED_BLACKSTONE: 8
+    GOLD_BLOCK: 2
+    RAW_GOLD_BLOCK: 3
+    NETHER_GOLD_ORE: 10
+    BASALT: 8
+    POLISHED_BASALT: 6
+    MAGMA_BLOCK: 5
+    QUARTZ_BLOCK: 4
+    NETHER_BRICKS: 6
+    ANCIENT_DEBRIS: 1
+    CRYING_OBSIDIAN: 3
+    OBSIDIAN: 4
+  coffres:
+    chance: 7
+    tables:
+      rare: 20
+      nether: 40
+      epique: 30
+      legendaire: 10
+  mobs:
+    chance: 6
+    liste:
+      PIGLIN: 30
+      PIGLIN_BRUTE: 10
+      HOGLIN: 20
+      MAGMA_CUBE: 20
+      BLAZE: 20
+  gardien:
+    type: PIGLIN_BRUTE
+    nom: "&6&lLe Brute Doré"
+    vie: 800
+    degats: 15
+    vitesse: 0.33
+    armure: 14
+    couleur-barre: YELLOW
+    equipement:
+      casque: GOLDEN_HELMET
+      plastron: NETHERITE_CHESTPLATE
+      main: GOLDEN_AXE
+    effets: ["fire_resistance:1", "resistance:1"]
+    renforts:
+      mobs: [PIGLIN_BRUTE, PIGLIN]
+      toutes-les-secondes: 18
+    recompenses:
+      argent: 14000
+      xp: 800
+    coffre: nether
+  recompenses:
+    argent: 12000
+    objets:
+      - {objet: NETHERITE_INGOT, min: 1, max: 1}

@@ -1,0 +1,62 @@
+marecage:
+  ordre: 8
+  nom: "&5Le Marais Maudit"
+  couleur: "&5"
+  icone: MANGROVE_ROOTS
+  description:
+    - "&7Une brume étrange recouvre le bloc."
+    - "&7Les sorcières rôdent dans la vase."
+  blocs-requis: 1700
+  biome: mangrove_swamp
+  argent-par-bloc: 4.5
+  blocs:
+    MUD: 15
+    PACKED_MUD: 8
+    MUD_BRICKS: 6
+    MANGROVE_LOG: 15
+    MANGROVE_ROOTS: 8
+    MUDDY_MANGROVE_ROOTS: 6
+    MANGROVE_LEAVES: 6
+    SLIME_BLOCK: 3
+    CLAY: 8
+    MOSS_BLOCK: 6
+    OCHRE_FROGLIGHT: 1
+    VERDANT_FROGLIGHT: 1
+    PEARLESCENT_FROGLIGHT: 1
+    GOLD_ORE: 4
+    REDSTONE_ORE: 5
+    DIAMOND_ORE: 1.5
+    EMERALD_ORE: 2
+  coffres:
+    chance: 5.5
+    tables:
+      commun: 25
+      rare: 45
+      epique: 25
+      legendaire: 5
+  mobs:
+    chance: 5.5
+    liste:
+      WITCH: 20
+      SLIME: 20
+      FROG: 20
+      DROWNED: 15
+      ZOMBIE: 15
+      ALLAY: 3
+  gardien:
+    type: WITCH
+    nom: "&5&lLa Sorcière du Marais"
+    vie: 460
+    vitesse: 0.3
+    armure: 6
+    couleur-barre: PURPLE
+    effets: ["regeneration:1"]
+    renforts:
+      mobs: [SLIME, WITCH]
+      toutes-les-secondes: 15
+    recompenses:
+      argent: 5200
+      xp: 350
+    coffre: tresor-gardien
+  recompenses:
+    argent: 4500

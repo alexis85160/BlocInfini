@@ -1,0 +1,65 @@
+souterrain:
+  ordre: 2
+  nom: "&7Les Cavernes"
+  couleur: "&7"
+  icone: STONE
+  description:
+    - "&7Le bloc s'enfonce dans la roche."
+    - "&7Les premiers minerais apparaissent !"
+  blocs-requis: 500
+  biome: dripstone_caves
+  argent-par-bloc: 1.5
+  blocs:
+    STONE: 30
+    COBBLESTONE: 15
+    ANDESITE: 8
+    DIORITE: 8
+    GRANITE: 8
+    GRAVEL: 6
+    TUFF: 5
+    DRIPSTONE_BLOCK: 5
+    CALCITE: 3
+    COAL_ORE: 12
+    IRON_ORE: 10
+    COPPER_ORE: 8
+    GOLD_ORE: 3
+    LAPIS_ORE: 2
+    REDSTONE_ORE: 3
+    DIAMOND_ORE: 0.5
+    MOSSY_COBBLESTONE: 3
+    AMETHYST_BLOCK: 1
+  coffres:
+    chance: 3.5
+    tables:
+      commun: 75
+      rare: 22
+      epique: 3
+  mobs:
+    chance: 5
+    liste:
+      ZOMBIE: 30
+      SKELETON: 25
+      SPIDER: 20
+      CAVE_SPIDER: 10
+      BAT: 15
+  gardien:
+    type: SKELETON
+    nom: "&f&lL'Ossuaire"
+    vie: 100
+    degats: 5
+    vitesse: 0.27
+    armure: 4
+    couleur-barre: WHITE
+    equipement:
+      casque: CHAINMAIL_HELMET
+      plastron: CHAINMAIL_CHESTPLATE
+      main: BOW
+    renforts:
+      mobs: [SKELETON, CAVE_SPIDER]
+      toutes-les-secondes: 20
+    recompenses:
+      argent: 500
+      xp: 80
+    coffre: tresor-gardien
+  recompenses:
+    argent: 500

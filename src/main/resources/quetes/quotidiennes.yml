@@ -1,0 +1,85 @@
+# Quêtes du jour : chaque jour, "nombre-par-jour" quêtes sont tirées au hasard dans cette liste
+# (les mêmes pour tout le serveur). Elles se remettent à zéro à minuit.
+quotidiennes: true
+nombre-par-jour: 3
+quetes:
+  casse-500:
+    nom: "&eÉchauffement"
+    icone: IRON_PICKAXE
+    description: ["&7Casse 500 blocs aujourd'hui."]
+    type: CASSER_BLOCS
+    objectif: 500
+    recompenses:
+      argent: 1500
+      xp: 50
+  casse-1500:
+    nom: "&6Marathon"
+    icone: DIAMOND_PICKAXE
+    description: ["&7Casse 1 500 blocs aujourd'hui."]
+    type: CASSER_BLOCS
+    objectif: 1500
+    recompenses:
+      argent: 5000
+      objets:
+        - {objet: EXPERIENCE_BOTTLE, min: 16, max: 16}
+  coffres-10:
+    nom: "&eFouilleur"
+    icone: CHEST
+    description: ["&7Ouvre 10 coffres du bloc."]
+    type: OUVRIR_COFFRES
+    objectif: 10
+    recompenses:
+      argent: 3000
+  mobs-30:
+    nom: "&cNettoyage"
+    icone: IRON_SWORD
+    description: ["&7Élimine 30 créatures nées du bloc."]
+    type: TUER_MOBS
+    objectif: 30
+    recompenses:
+      argent: 2500
+      objets:
+        - {objet: GOLDEN_APPLE, min: 2, max: 2}
+  gardien-1:
+    nom: "&4Chasse au gardien"
+    icone: WITHER_SKELETON_SKULL
+    description: ["&7Vaincs un gardien de phase."]
+    type: VAINCRE_GARDIENS
+    objectif: 1
+    recompenses:
+      argent: 5000
+  bois-200:
+    nom: "&2Grande coupe"
+    icone: OAK_LOG
+    description: ["&7Récolte 200 bûches (toutes essences)."]
+    type: CASSER_BLOC
+    cible: OAK_LOG,BIRCH_LOG,SPRUCE_LOG,DARK_OAK_LOG,JUNGLE_LOG,MANGROVE_LOG,CRIMSON_STEM,WARPED_STEM
+    objectif: 200
+    recompenses:
+      argent: 2500
+  minerais-100:
+    nom: "&7Filon"
+    icone: IRON_ORE
+    description: ["&7Mine 100 minerais."]
+    type: CASSER_BLOC
+    cible: COAL_ORE,IRON_ORE,COPPER_ORE,GOLD_ORE,REDSTONE_ORE,LAPIS_ORE,DIAMOND_ORE,EMERALD_ORE,DEEPSLATE_COAL_ORE,DEEPSLATE_IRON_ORE,DEEPSLATE_GOLD_ORE,DEEPSLATE_REDSTONE_ORE,DEEPSLATE_LAPIS_ORE,DEEPSLATE_DIAMOND_ORE,DEEPSLATE_EMERALD_ORE,NETHER_GOLD_ORE,NETHER_QUARTZ_ORE
+    objectif: 100
+    recompenses:
+      argent: 4000
+  argent-20000:
+    nom: "&6Bonne journée"
+    icone: GOLD_INGOT
+    description: ["&7Gagne 20 000 $ grâce au bloc."]
+    type: GAGNER_ARGENT
+    objectif: 20000
+    recompenses:
+      argent: 4000
+  pierre-300:
+    nom: "&7Carrière"
+    icone: COBBLESTONE
+    description: ["&7Casse 300 blocs de pierre (toutes sortes)."]
+    type: CASSER_BLOC
+    cible: STONE,COBBLESTONE,ANDESITE,DIORITE,GRANITE,DEEPSLATE,COBBLED_DEEPSLATE,TUFF,BLACKSTONE,NETHERRACK,END_STONE
+    objectif: 300
+    recompenses:
+      argent: 2000

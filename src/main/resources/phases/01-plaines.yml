@@ -1,0 +1,69 @@
+# ==============================================================
+# Une phase = un fichier (ou plusieurs phases par fichier).
+# La clé (plaines) doit être unique. L'ordre de jeu suit "ordre".
+# Tous les champs sont expliqués dans phases/LISEZMOI.txt
+# ==============================================================
+plaines:
+  ordre: 1
+  nom: "&aLes Plaines"
+  couleur: "&a"
+  icone: GRASS_BLOCK
+  description:
+    - "&7Là où tout commence : un simple"
+    - "&7bloc d'herbe flottant dans le vide..."
+  blocs-requis: 300
+  biome: plains
+  argent-par-bloc: 1
+  message-entree:
+    - "&a&lLes Plaines &7— casse le bloc sous tes pieds pour commencer !"
+  blocs:
+    GRASS_BLOCK: 30
+    DIRT: 25
+    OAK_LOG: 18
+    BIRCH_LOG: 8
+    STONE: 12
+    COBBLESTONE: 10
+    GRAVEL: 5
+    SAND: 5
+    CLAY: 3
+    OAK_LEAVES: 6
+    PUMPKIN: 2
+    MELON: 2
+    HAY_BLOCK: 2
+    COAL_ORE: 6
+    IRON_ORE: 2
+  coffres:
+    chance: 3
+    tables:
+      commun: 90
+      rare: 10
+  mobs:
+    chance: 4
+    liste:
+      COW: 25
+      SHEEP: 25
+      PIG: 25
+      CHICKEN: 25
+      HORSE: 5
+  gardien:
+    type: ZOMBIE
+    nom: "&2&lGrognard des Plaines"
+    vie: 60
+    degats: 4
+    vitesse: 0.26
+    couleur-barre: GREEN
+    equipement:
+      casque: LEATHER_HELMET
+      main: STONE_SWORD
+    renforts:
+      mobs: [ZOMBIE]
+      toutes-les-secondes: 25
+    recompenses:
+      argent: 250
+      xp: 50
+    coffre: tresor-gardien
+  # Récompense donnée à chaque membre connecté quand la phase est terminée
+  recompenses:
+    argent: 200
+    objets:
+      - {objet: IRON_PICKAXE, min: 1, max: 1}

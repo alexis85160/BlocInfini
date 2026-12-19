@@ -1,0 +1,101 @@
+name: BlocInfini
+version: '${project.version}'
+main: fr.blocinfini.BlocInfini
+api-version: '1.20'
+description: Le OneBlock complet en français - phases, gardiens, coffres, quêtes, prestige.
+authors: [alexis85160]
+website: https://github.com/alexis85160/BlocInfini
+softdepend: [SuperiorSkyblock2, Vault, XConomy, PlaceholderAPI, ItemsAdder, dynmap, Multiverse-Core]
+commands:
+  ob:
+    description: Menu et commandes du Bloc Infini
+    usage: /<command> [aide]
+    aliases: [oneblock, blocinfini, bloc]
+    permission: blocinfini.joueur
+  oba:
+    description: Administration du Bloc Infini
+    usage: /<command>
+    aliases: [oneblockadmin, blocinfiniadmin]
+    permission: blocinfini.admin
+permissions:
+  blocinfini.joueur:
+    description: Jouer au Bloc Infini (donne toutes les commandes /ob ci-dessous)
+    default: true
+    children:
+      blocinfini.commande.menu: true
+      blocinfini.commande.go: true
+      blocinfini.commande.info: true
+      blocinfini.commande.phases: true
+      blocinfini.commande.quetes: true
+      blocinfini.commande.quotidiennes: true
+      blocinfini.commande.reclamer: true
+      blocinfini.commande.ameliorations: true
+      blocinfini.commande.prestige: true
+      blocinfini.commande.top: true
+      blocinfini.commande.barre: true
+      blocinfini.commande.deplacer: true
+      blocinfini.commande.inviter: true
+      blocinfini.commande.rejoindre: true
+      blocinfini.commande.exclure: true
+      blocinfini.commande.quitter: true
+      blocinfini.commande.version: true
+      blocinfini.commande.aide: true
+  blocinfini.commande.menu:
+    description: /ob et /ob menu
+    default: true
+  blocinfini.commande.go:
+    description: /ob go (aller à son bloc)
+    default: true
+  blocinfini.commande.info:
+    description: /ob info
+    default: true
+  blocinfini.commande.phases:
+    description: /ob phases
+    default: true
+  blocinfini.commande.quetes:
+    description: /ob quetes
+    default: true
+  blocinfini.commande.quotidiennes:
+    description: /ob quotidiennes
+    default: true
+  blocinfini.commande.reclamer:
+    description: /ob reclamer (réclamer toutes les quêtes terminées)
+    default: true
+  blocinfini.commande.ameliorations:
+    description: /ob ameliorations
+    default: true
+  blocinfini.commande.prestige:
+    description: /ob prestige
+    default: true
+  blocinfini.commande.top:
+    description: /ob top
+    default: true
+  blocinfini.commande.barre:
+    description: /ob barre
+    default: true
+  blocinfini.commande.deplacer:
+    description: /ob deplacer (le chef déplace le bloc)
+    default: true
+  blocinfini.commande.inviter:
+    description: /ob inviter (mode autonome)
+    default: true
+  blocinfini.commande.rejoindre:
+    description: /ob rejoindre (mode autonome)
+    default: true
+  blocinfini.commande.exclure:
+    description: /ob exclure (mode autonome)
+    default: true
+  blocinfini.commande.quitter:
+    description: /ob quitter (mode autonome)
+    default: true
+  blocinfini.commande.version:
+    description: /ob version
+    default: true
+  blocinfini.commande.aide:
+    description: /ob aide
+    default: true
+  blocinfini.admin:
+    description: Administration (/oba), casser le bloc des autres îles, notifications de mise à jour
+    default: op
+    children:
+      blocinfini.joueur: true

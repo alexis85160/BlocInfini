@@ -1,0 +1,67 @@
+neant:
+  ordre: 12
+  nom: "&dLe Néant"
+  couleur: "&d"
+  icone: END_STONE
+  description:
+    - "&7Au-delà de tout : les terres de l'End."
+    - "&7Termine-la pour maîtriser le bloc !"
+    - "&7Ensuite, elle se répète à l'infini"
+    - "&7(avec son gardien) jusqu'au prestige."
+  blocs-requis: 4000
+  biome: end_highlands
+  argent-par-bloc: 8
+  bloc-sceau: END_PORTAL_FRAME
+  blocs:
+    END_STONE: 30
+    END_STONE_BRICKS: 10
+    PURPUR_BLOCK: 10
+    PURPUR_PILLAR: 5
+    OBSIDIAN: 8
+    CHORUS_FLOWER: 0
+    SHULKER_BOX: 0
+    MAGENTA_SHULKER_BOX: 0
+    PURPLE_STAINED_GLASS: 3
+    DRAGON_EGG: 0
+    AMETHYST_BLOCK: 4
+    DIAMOND_BLOCK: 0.3
+    EMERALD_BLOCK: 0.3
+    DEEPSLATE_DIAMOND_ORE: 3
+    DEEPSLATE_EMERALD_ORE: 2
+    ANCIENT_DEBRIS: 1
+    CRYING_OBSIDIAN: 3
+  coffres:
+    chance: 7
+    tables:
+      epique: 40
+      neant: 40
+      legendaire: 20
+  mobs:
+    chance: 6
+    liste:
+      ENDERMAN: 50
+      ENDERMITE: 20
+      SHULKER: 15
+      PHANTOM: 15
+  gardien:
+    type: ENDERMAN
+    nom: "&5&lL'Ombre du Néant"
+    vie: 1000
+    degats: 16
+    vitesse: 0.35
+    armure: 16
+    couleur-barre: PURPLE
+    effets: ["resistance:2", "regeneration:1"]
+    renforts:
+      mobs: [ENDERMITE, PHANTOM, ENDERMAN]
+      toutes-les-secondes: 15
+    recompenses:
+      argent: 25000
+      xp: 1500
+      objets:
+        - {objet: DRAGON_BREATH, min: 2, max: 4}
+    coffre: neant
+  recompenses:
+    argent: 20000
+    objets:
+      - {objet: ELYTRA, min: 1, max: 1}

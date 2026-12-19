@@ -1,0 +1,64 @@
+toundra:
+  ordre: 5
+  nom: "&bLa Toundra Gelée"
+  couleur: "&b"
+  icone: BLUE_ICE
+  description:
+    - "&7Un froid mordant envahit le bloc."
+    - "&7Glace, neige et créatures du givre."
+  blocs-requis: 1100
+  biome: snowy_slopes
+  argent-par-bloc: 3
+  blocs:
+    SNOW_BLOCK: 20
+    ICE: 12
+    PACKED_ICE: 12
+    BLUE_ICE: 5
+    POWDER_SNOW: 0
+    SPRUCE_LOG: 12
+    SPRUCE_LEAVES: 6
+    STONE: 12
+    CALCITE: 4
+    COAL_ORE: 6
+    IRON_ORE: 7
+    DIAMOND_ORE: 1
+    EMERALD_ORE: 1
+    LAPIS_ORE: 3
+  coffres:
+    chance: 5
+    tables:
+      commun: 45
+      rare: 42
+      epique: 12
+      legendaire: 1
+  mobs:
+    chance: 5
+    liste:
+      POLAR_BEAR: 15
+      STRAY: 30
+      FOX: 20
+      RABBIT: 20
+      GOAT: 15
+      SNOW_GOLEM: 5
+  gardien:
+    type: STRAY
+    nom: "&b&lSpectre du Givre"
+    vie: 260
+    degats: 8
+    vitesse: 0.3
+    armure: 8
+    couleur-barre: BLUE
+    equipement:
+      casque: DIAMOND_HELMET
+      plastron: IRON_CHESTPLATE
+      main: BOW
+    effets: ["resistance:1"]
+    renforts:
+      mobs: [STRAY]
+      toutes-les-secondes: 18
+    recompenses:
+      argent: 2200
+      xp: 200
+    coffre: tresor-gardien
+  recompenses:
+    argent: 2000

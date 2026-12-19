@@ -1,0 +1,26 @@
+rare:
+  nom: "&9Coffre rare"
+  rang: 2
+  conteneur: CHEST
+  objets-min: 3
+  objets-max: 6
+  argent: 50
+  particule: ENCHANT
+  son: BLOCK_ENCHANTMENT_TABLE_USE
+  annonce: false
+  objets:
+    - {objet: IRON_INGOT, min: 2, max: 8, poids: 20}
+    - {objet: GOLD_INGOT, min: 1, max: 5, poids: 14}
+    - {objet: REDSTONE, min: 4, max: 16, poids: 12}
+    - {objet: LAPIS_LAZULI, min: 4, max: 12, poids: 12}
+    - {objet: EXPERIENCE_BOTTLE, min: 3, max: 10, poids: 12}
+    - {objet: COOKED_BEEF, min: 4, max: 10, poids: 12}
+    - {objet: OBSIDIAN, min: 1, max: 4, poids: 8}
+    - {objet: WATER_BUCKET, min: 1, max: 1, poids: 6}
+    - {objet: LAVA_BUCKET, min: 1, max: 1, poids: 5}
+    - {objet: NAME_TAG, min: 1, max: 1, poids: 4}
+    - {objet: SADDLE, min: 1, max: 1, poids: 3}
+    - {objet: DIAMOND, min: 1, max: 2, poids: 4}
+    - {objet: ENCHANTED_BOOK, min: 1, max: 1, poids: 4, enchantements: {efficiency: 2}}
+    - {objet: ENCHANTED_BOOK, min: 1, max: 1, poids: 4, enchantements: {fortune: 1}}
+    - {objet: IRON_PICKAXE, min: 1, max: 1, poids: 4, enchantements: {efficiency: 2, unbreaking: 1}}

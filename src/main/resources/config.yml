@@ -1,0 +1,222 @@
+# ==============================================================
+#   BLOC INFINI - configuration générale
+#   Après une modification : /oba reload
+#   Voir LISEZMOI.txt pour le plan des fichiers.
+# ==============================================================
+
+# auto             = SuperiorSkyblock2 s'il est installé, sinon mode autonome
+# superiorskyblock = le Bloc Infini est au centre de chaque île SuperiorSkyblock2
+# autonome         = le plugin crée son propre monde vide avec un bloc par joueur
+mode: auto
+
+superiorskyblock:
+  # Le bloc est placé au centre de l'île + ce décalage (y: -1 = juste sous les pieds au spawn de l'île)
+  decalage:
+    x: 0
+    y: -1
+    z: 0
+  # Placer le bloc automatiquement quand une île est créée (/is create)
+  bloc-a-la-creation: true
+  # Attente (en ticks, 20 = 1 s) après la création, le temps que l'île soit collée
+  delai-creation-ticks: 60
+  # Effacer la progression OneBlock quand une île est dissoute (/is disband)
+  supprimer-a-la-dissolution: true
+  # true = seul le chef peut déplacer le bloc (/ob deplacer) ; false = tous les membres
+  seul-le-chef-deplace: true
+
+autonome:
+  monde: blocinfini
+  espacement: 300
+  hauteur: 100
+  garder-inventaire: true
+
+securite:
+  # Seuls les membres de l'île peuvent casser son bloc (les admins passent outre)
+  membres-seulement: true
+  # En mode créatif, le bloc se régénère mais ne rapporte rien et ne fait pas avancer la phase
+  creatif-sans-recompense: true
+
+bloc:
+  # Délai avant que le bloc suivant apparaisse (1 = instantané)
+  delai-regeneration-ticks: 1
+  # Les objets jaillissent vers le haut au lieu de tomber dans le vide
+  force-jaillissement: 0.25
+  # Une barrière invisible est posée sous le sable/gravier s'il n'y a rien dessous
+  support-anti-chute: true
+
+coffres:
+  # false = on reçoit le contenu des coffres générés, mais pas le coffre (ou la boîte de shulker) lui-même
+  donner-le-conteneur: false
+
+recompenses:
+  # Argent (XConomy via Vault) gagné par bloc cassé, si la phase ne précise pas "argent-par-bloc"
+  argent-par-bloc: 1.0
+  # XP en plus de l'XP normale du bloc
+  xp-par-bloc: 1
+
+affichage:
+  # Barre au-dessus de la hotbar après chaque bloc cassé
+  barre-action: true
+
+hologramme:
+  actif: true
+  hauteur: 2.6
+  # Distance de vue (1.0 = 64 blocs)
+  distance: 0.75
+  # L'hologramme est créé quand un joueur est à moins de X blocs
+  rayon-apparition: 48
+
+barre-progression:
+  actif: true
+  rayon: 40
+  # Couleur de la barre par phase (PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE)
+  couleurs:
+    plaines: GREEN
+    souterrain: WHITE
+    foret: GREEN
+    ocean: BLUE
+    toundra: WHITE
+    desert: YELLOW
+    jungle: GREEN
+    marecage: PURPLE
+    profondeurs: PURPLE
+    nether: RED
+    citadelle: YELLOW
+    neant: PURPLE
+
+# Change le biome autour du bloc quand on change de phase (la phase indique son biome)
+biome:
+  actif: true
+  rayon: 16
+
+mobs:
+  # Pas plus de X mobs du bloc autour de lui (évite les accumulations)
+  maximum-autour-du-bloc: 6
+  bebes-adultes: true
+
+gardiens:
+  # Un gardien apparaît à la fin de chaque phase qui en a un. false = désactive tous les gardiens
+  actif: true
+  # Le gardien est ramené au bloc s'il s'éloigne de plus de X blocs (ou tombe)
+  distance-max: 20
+
+phase:
+  # Annonce dans le chat quand une île change de phase
+  annonce-globale: true
+
+effets:
+  particules-regeneration: true
+  feux-artifice: true
+
+quetes:
+  # Prévenir les autres membres de l'île quand quelqu'un réclame une quête
+  annonce-ile: true
+  # À la connexion, rappeler les quêtes terminées pas encore réclamées (message cliquable)
+  rappel-connexion: true
+
+prestige:
+  actif: true
+  maximum: 100
+  # Prix du prestige : prix-de-base x multiplicateur^prestige actuel (0 = gratuit)
+  prix-de-base: 50000
+  multiplicateur-prix: 1.6
+  reinitialiser-quetes: true
+  reinitialiser-ameliorations: false
+  # Bonus permanents gagnés à chaque niveau de prestige
+  bonus-par-niveau:
+    argent: 10          # +10 % d'argent par bloc
+    chance-coffre: 0.5  # +0,5 point de chance de coffre
+    experience: 10      # +10 % d'XP
+    double-butin: 1     # +1 point de chance de doubler le butin
+  # Récompense donnée au joueur qui lance le prestige
+  recompenses:
+    argent: 0
+    objets:
+      - {objet: NETHER_STAR, min: 1, max: 1}
+      - {objet: EXPERIENCE_BOTTLE, min: 32, max: 32}
+    commandes: []
+  # Commandes lancées pour CHAQUE membre de l'île (%joueur%, %prestige%)
+  # exemple avec LuckPerms : "lp user %joueur% permission set blocinfini.prestige.%prestige% true"
+  commandes-par-membre: []
+
+# Paliers de blocs cassés au total : récompense + annonce (une seule fois par île)
+paliers:
+  1000:
+    argent: 1000
+    objets:
+      - {objet: GOLDEN_APPLE, min: 2, max: 2}
+  10000:
+    argent: 10000
+    objets:
+      - {objet: DIAMOND, min: 8, max: 8}
+  50000:
+    argent: 50000
+    objets:
+      - {objet: NETHERITE_INGOT, min: 1, max: 1}
+  100000:
+    argent: 100000
+    objets:
+      - {objet: ELYTRA, min: 1, max: 1}
+  250000:
+    argent: 250000
+    objets:
+      - {objet: BEACON, min: 1, max: 1}
+
+# Boosters automatiques (les admins peuvent aussi en lancer : /oba booster ARGENT 2 30)
+evenements:
+  automatique: true
+  intervalle-minutes: 90
+  joueurs-minimum: 2
+  barre-boss: true
+  duree-reference-minutes: 30
+  liste:
+    heure-doree:
+      nom: "&6Heure dorée"
+      type: ARGENT
+      multiplicateur: 2
+      duree-minutes: 20
+      poids: 30
+    pluie-de-coffres:
+      nom: "&ePluie de coffres"
+      type: COFFRE
+      multiplicateur: 2.5
+      duree-minutes: 15
+      poids: 25
+    savoir-ancien:
+      nom: "&aSavoir ancien"
+      type: XP
+      multiplicateur: 2
+      duree-minutes: 20
+      poids: 25
+    corne-abondance:
+      nom: "&bCorne d'abondance"
+      type: BUTIN
+      multiplicateur: 2
+      duree-minutes: 10
+      poids: 15
+    acceleration:
+      nom: "&dAccélération temporelle"
+      type: BLOCS
+      multiplicateur: 2
+      duree-minutes: 10
+      poids: 5
+
+dynmap:
+  actif: true
+  calque: "Blocs Infinis"
+  icone: star
+  cache-par-defaut: false
+  texte: "%ile% - %phase% (%blocs% blocs)"
+
+menus:
+  vitre: BLACK_STAINED_GLASS_PANE
+  # Cacher le contenu des phases pas encore atteintes (effet découverte)
+  cacher-phases-verrouillees: false
+
+# Sauvegarde des îles (donnees/iles/) toutes les X minutes
+sauvegarde-minutes: 5
+# Une copie zip de donnees/ par jour dans donnees/sauvegardes/ : nombre de jours gardés (0 = aucune copie)
+sauvegardes-quotidiennes: 7
+
+# Prévenir la console et les admins quand une nouvelle version est publiée sur GitHub
+verifier-mises-a-jour: true
